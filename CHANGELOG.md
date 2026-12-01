@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.1
+
+- Limit automatic voice matching and Humanizer review to requested writing and profile work; reuse loaded guidance rather than rereading it on every turn.
+
 ## 0.12.0
 
 - Execute candidate comparisons and gate final output on complete meaning and voice review, retaining existing edit scopes and correction budgets.
