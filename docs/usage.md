@@ -19,6 +19,8 @@ A one-off correction applies to the current draft. Say “remember this for futu
 
 ## Write or rewrite in my voice
 
+The skill applies to requested writing deliverables, voice matching, humanizing, and profile work. Ordinary questions, explanations, coding, debugging, and status updates do not trigger it just because the reply uses prose. A saved default can select your profile automatically for writing requests. Within one chat, reuse loaded guides unless they change or their contents are no longer available.
+
 ```text
 Use $match-writing-voice to rewrite this results section in my saved voice.
 ```

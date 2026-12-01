@@ -1,11 +1,17 @@
 ---
 name: match-writing-voice
-description: Create or update a voice profile from writing samples and revisions. Draft, rewrite, and humanize text in that voice while preserving meaning and source details.
+description: Match a voice for prose drafts, rewrites, humanizing, or learning a profile. Use for writing deliverables, not routine Q&A, coding, debugging, or status updates.
 ---
 
 # Match Writing Voice
 
 Use the profile for voice and the current draft or brief for content. Humanizer is part of every draft and rewrite.
+
+## When to load
+
+Use for requested prose deliverables, such as an email, paragraph, essay, report, post, or drafted assignment answer; explicit voice matching or humanizing; and profile learning or updates. Ordinary questions, explanations, research summaries, coding, debugging, and progress reports do not activate this skill merely because the response contains prose. An explicit request to draft or revise that material in a voice still applies.
+
+Load the profile and relevant references when first needed. Reuse their available contents within the chat rather than rereading unchanged files on every turn. Read again when a relevant file changes, the chosen profile changes, or the earlier contents are no longer available. Load supporting references only for the current writing task.
 
 ## Create or update a voice profile
 

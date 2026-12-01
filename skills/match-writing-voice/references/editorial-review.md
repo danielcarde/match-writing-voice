@@ -1,6 +1,6 @@
 # Editorial review that preserves the voice
 
-Use this reference to plan and review drafts and rewrites by default, or when asked to audit generic or AI-associated writing patterns. The review synthesizes selected ideas from Humanizer, Avoid AI Writing, De-Slop, and related skills. See the pinned [provenance](provenance.md) and [upstream notices](upstream-license.md).
+Use this reference within a requested prose draft, rewrite, or editorial audit. An ordinary answer, explanation, coding task, or progress update does not require loading it merely because it contains prose. Reuse the guidance already available in the chat. The review synthesizes selected ideas from Humanizer, Avoid AI Writing, De-Slop, and related skills. See the pinned [provenance](provenance.md) and [upstream notices](upstream-license.md).
 
 ## Establish purpose before scanning words
 
